@@ -1,5 +1,5 @@
 import {app} from  './app.js'
-import { sequelize } from 'sequelize'
+import { sequelize } from './database.js'
 
 async function iniciar() { //função p chamar o BD
     try {
